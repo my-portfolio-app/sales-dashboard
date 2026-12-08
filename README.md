@@ -63,4 +63,4 @@
 
 ## ライセンス
 
-(公開前に決めて記入します。例: All rights reserved)
+All rights reserved
