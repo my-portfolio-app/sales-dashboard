@@ -1,0 +1,11 @@
+# Excel の一時ファイル・バックアップ
+~$*
+*.tmp
+.~lock.*
+
+# macOS
+.DS_Store
+
+# 公開しない作業用ファイル
+*_backup.*
+private/
